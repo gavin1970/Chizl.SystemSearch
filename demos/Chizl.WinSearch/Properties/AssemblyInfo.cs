@@ -30,7 +30,7 @@ using System.Runtime.InteropServices;
 //      Revision
 // 
 [assembly: AssemblyVersion("6.0.0.0")]
-[assembly: AssemblyFileVersion("6.11.15.1147")]
+[assembly: AssemblyFileVersion("6.12.01.2308")]
 [assembly: AssemblyInformationalVersion("6.9.18.0")]
 [assembly: AssemblyKeyFileAttribute("")]
 [assembly: AssemblyDelaySignAttribute(false)]

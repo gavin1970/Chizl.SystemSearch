@@ -314,7 +314,7 @@
             this.ListMenuCopyList,
             this.ListMenuExportList});
             this.CMenuList.Name = "CMenuList";
-            this.CMenuList.Size = new System.Drawing.Size(227, 226);
+            this.CMenuList.Size = new System.Drawing.Size(227, 248);
             this.CMenuList.Opening += new System.ComponentModel.CancelEventHandler(this.CMenuList_Opening);
             // 
             // ListMenuFilters
@@ -386,7 +386,7 @@
             // 
             this.ListMenuRescanRoot.Name = "ListMenuRescanRoot";
             this.ListMenuRescanRoot.Size = new System.Drawing.Size(226, 22);
-            this.ListMenuRescanRoot.Text = "&Rescan Root Directory";
+            this.ListMenuRescanRoot.Text = "&Rescan File Directory";
             this.ListMenuRescanRoot.Click += new System.EventHandler(this.ListMenuRescanRoot_Click);
             // 
             // toolStripCopyContentTip
