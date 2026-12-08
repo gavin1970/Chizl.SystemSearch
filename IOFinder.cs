@@ -420,7 +420,7 @@ namespace Chizl.SystemSearch
                 if (_cancelTokenSource.IsCancellationRequested || GlobalSettings.HasShutdown)
                     break;
 
-                var wc = searchCriteria.SearchCriteria[i];
+                var wc = searchCriteria.SearchCriteria[i];  // should be a single byte in size
                 var prevDicCount = findingsDic.Count();
                 var hasData = findingsDic != null && findingsDic.Count > 0;
 
@@ -430,8 +430,8 @@ namespace Chizl.SystemSearch
                     if (!hasData)
                         continue;
 
-                    List<string> removePaths = new List<string>();
-                    ConcurrentDictionary<string, bool> contentFindings = new ConcurrentDictionary<string, bool>();
+                    // List<string> removePaths = new List<string>();
+                    // ConcurrentDictionary<string, bool> contentFindings = new ConcurrentDictionary<string, bool>();
                     // List<(string file, bool noext)> dicList = findingsDic.Select(s => (s.Key, s.Value)).Cast<(string, bool)>().ToList();
                     var dicList = new List<(string file, bool noext)>();
                     var verified = 0;
@@ -450,10 +450,13 @@ namespace Chizl.SystemSearch
                             verified++;
                         }
                     }
-                    alreadyVerified = true;
-                    // retVal = true;
+
+                    if (verified > 0)
+                        alreadyVerified = true;
+
                     // [includes:D:\] + [extensions:log|md] + [contents:gavin]
                     // List<(string file, bool noext)> dicList = findingsDic.Select(s => (s.Key, s.Value)).Cast<(string, bool)>().ToList();
+
                     // for later
                     contentSearchCnt = dicList.Count;
                     // reset
